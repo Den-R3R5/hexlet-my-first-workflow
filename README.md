@@ -1,1 +1,2 @@
-hexlet-my-first-workflow
+# hexlet-my-first-workflow
+[![hello-world](https://github.com/Den-R3R5/hexlet-my-first-workflow/actions/workflows/hello-world.yml/badge.svg)](https://github.com/Den-R3R5/hexlet-my-first-workflow/actions/workflows/hello-world.yml)
